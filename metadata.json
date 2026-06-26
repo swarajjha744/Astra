@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Student Task Workspace",
+  "description": "A high-fidelity cinematic space-travel themed task automation and student productivity workspace with calendar syncing, deadline alerts, and study groups.",
+  "requestFramePermissions": ["notifications"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
